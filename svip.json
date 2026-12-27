@@ -22,7 +22,7 @@
 	  
 	   {
       "key": "巨量资源",
-      "name": "巨量资源2┃刺桐",
+      "name": "巨量资源",
       "type": 1,
       "api": "https://api.juliang.live/api/provide/vod/",
       "searchable": 1,
@@ -82,16 +82,7 @@
         "AI漫剧"
       ]
     },
-    {
-      "key": "豆豆",
-      "name": "水东",
-      "type": 3,
-      "api": "csp_DouDou",
-      "jar": "./lib/duo.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+
     {
       "key": "柠檬",
       "name": "换源",
