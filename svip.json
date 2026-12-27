@@ -84,7 +84,7 @@
     },
     {
       "key": "豆豆",
-      "name": "公众号:刺桐娱乐┃QQ群:808589793",
+      "name": "水东",
       "type": 3,
       "api": "csp_DouDou",
       "jar": "./lib/duo.jar",
@@ -94,7 +94,7 @@
     },
     {
       "key": "柠檬",
-      "name": "点我可换源",
+      "name": "换源",
       "type": 3,
       "api": "csp_Nmvod",
       "playerType": 2,
