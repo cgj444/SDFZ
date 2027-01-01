@@ -12,13 +12,16 @@
   ],
   "sites": [
    
-	  {
-            "key": "豆瓣",
-            "name": "老陈推荐",
-            "type": 3,
-            "api": "csp_Douban",
-            "searchable": 0
-        },
+	   {
+      "key": "cy_douban",
+      "name": "老陈荐片",
+      "type": 3,
+      "api": "csp_Douban",
+      "group": "预告",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
 	  
 	   {
       "key": "巨量资源",
@@ -386,16 +389,7 @@
       "changeable": 1,
       "genre": "shortdrama"
     },
-    {
-      "key": "cy_douban",
-      "name": "初忆┃豆瓣荐片",
-      "type": 3,
-      "api": "csp_Douban",
-      "group": "预告",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0
-    },
+  
     {
       "key": "cy_about",
       "name": "初忆┃关于",
